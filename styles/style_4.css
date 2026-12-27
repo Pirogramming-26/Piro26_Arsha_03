@@ -1,3 +1,4 @@
+/** Subscribe to our newsletter 시작 **/
 .newsletter_ui {
     background-color:#f4f6f8;
     margin:70px;
@@ -107,3 +108,112 @@
         width:250px;
     }
 }
+/** Subscribe to our newsletter 끝 **/
+
+
+/** Recent Blog Posts 시작 **/
+.recent_blog_posts {
+    background-color:#f4f6f8;
+    padding:60px 0;
+}
+
+.recent_blog_posts .section_title {}
+.recent_blog_posts .section_title h2 {}
+.recent_blog_posts .section_title p {}
+
+.recent_blog_posts .section_bottom {
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    max-width:1320px;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+.recent_blog_posts .section_bottom .blog_post {
+    flex:1;
+    min-width:0;
+    background-color:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 3px 10px #ddd;
+}
+
+.recent_blog_posts .section_bottom .blog_post .image {
+    position:relative;
+    overflow:hidden;
+}
+
+.recent_blog_posts .section_bottom .blog_post .image img {
+    width:100%;
+    transition:0.3s;
+}
+
+.recent_blog_posts .section_bottom .blog_post .image .date {
+    position:absolute;
+    bottom:0px;
+    right:0px;
+    background-color:#47b2e4;
+    color:#fff;
+    padding:5px 7px;
+}
+
+.recent_blog_posts .section_bottom .blog_post .content {
+    padding:25px;
+}
+
+.recent_blog_posts .section_bottom .blog_post .content h3 {
+    color:#37517e;
+    font-size:1.4rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.recent_blog_posts .section_bottom .blog_post .content h3 a {
+    color:inherit;
+}
+
+.recent_blog_posts .section_bottom .blog_post .content .icons {
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.recent_blog_posts .section_bottom .blog_post .content .icons span {
+    color:#888;
+}
+
+.recent_blog_posts .section_bottom .blog_post .content .icons .file_icon {}
+.recent_blog_posts .section_bottom .blog_post .content .icons .person_icon {}
+
+.recent_blog_posts .section_bottom .blog_post .content .icons .file_icon img {
+    width:16px;
+}
+
+.recent_blog_posts .section_bottom .blog_post .content .icons .person_icon img {
+    width:16px;
+}
+
+
+.recent_blog_posts .section_bottom .blog_post .content .read_more {
+    display:block;
+    font-weight:600;
+    color:#888;
+    border-top:1px solid #e5e5e5;
+    margin-top:20px;
+    padding-top:20px;
+}
+
+
+.recent_blog_posts .section_bottom .blog_post:hover .image img {
+    transform:scale(1.1);
+}
+
+.recent_blog_posts .section_bottom .blog_post:hover .content h3 a {
+    color:#47b2e4;
+}
+
+.recent_blog_posts .section_bottom .blog_post:hover .content .read_more {
+    color:#47b2e4;
+}
+/** Recent Blog Posts 끝 **/
