@@ -1,0 +1,109 @@
+.newsletter_ui {
+    background-color:#f4f6f8;
+    margin:70px;
+    padding:70px 40px 0;
+    border-radius:20px;
+    min-height:480px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.newsletter_ui .left {
+    padding-bottom:70px;
+}
+
+.newsletter_ui .left .top {}
+
+.newsletter_ui .left .top h2 {
+    font-size:2rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.newsletter_ui .left .top p {
+    margin-bottom:30px;
+}
+
+.newsletter_ui .left .bottom {
+    display:flex;
+    align-items:center;
+    border:1px solid #47b2e4;
+    border-radius:30px;
+    background-color:#fff;
+    overflow:hidden;
+}
+
+.newsletter_ui .left .bottom input[type="email"] {
+    flex:1;
+    min-width:0;
+    border:none;
+    background:none;
+    padding-left:20px;
+}
+
+.newsletter_ui .left .bottom #subscribe_btn {
+    background-color:#47b2e4;
+    color:#fff;
+    font-weight:600;
+    padding:12px 24px;
+    border-radius:0;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.newsletter_ui .left .bottom #subscribe_btn:hover {
+    background-color:#3995bf;
+}
+
+.newsletter_ui .right {
+    align-self:flex-end;
+}
+
+.newsletter_ui .right img {
+    width:350px;
+    max-width:100%;
+}
+
+/* 모바일 화면 */
+@media (max-width:767px) {
+    .newsletter_ui {
+        flex-direction:column;
+        margin:20px;
+        padding:24px 24px 0;
+    }
+
+    .newsletter_ui .left {
+        width:100%;
+        padding-bottom:24px;
+    }
+
+    .newsletter_ui .left .top h2 {
+        font-size:1.8rem;
+    }
+
+    .newsletter_ui .right {
+        align-self:center;
+    }
+
+    .newsletter_ui .right img {
+        width:230px;
+    }
+}
+
+/* 태블릿 화면 */
+@media (min-width:768px) and (max-width:991px) {
+    .newsletter_ui {
+        margin:30px;
+        padding:30px 30px 0;
+        gap:20px;
+    }
+
+    .newsletter_ui .left {
+        padding-bottom:30px;
+    }
+
+    .newsletter_ui .right img {
+        width:250px;
+    }
+}
