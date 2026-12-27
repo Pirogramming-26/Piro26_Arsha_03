@@ -1,3 +1,48 @@
+/* ===== 공통 ===== */
+.section {padding:60px 0; overflow:hidden;}
+.inner {max-width:1320px; margin:0 auto; padding:0 12px;}
+
+.section_title {padding-bottom:60px; text-align:center;}
+.section_title h2 {
+    position:relative;
+    margin-bottom:20px; padding-bottom:20px;
+    font-size:32px; font-weight:700; text-transform:uppercase;
+}
+.section_title h2::before {
+    content:''; position:absolute; left:50%; bottom:1px;
+    width:160px; height:1px; margin-left:-80px;
+    background:#b4b4b4;
+}
+.section_title h2::after {
+    content:''; position:absolute; left:50%; bottom:0;
+    width:60px; height:3px; margin-left:-30px;
+    background:#47b2e4;
+}
+@media (max-width:1399px) {.inner {max-width:1140px;}}
+@media (max-width:1199px) {.inner {max-width:960px;}}
+@media (max-width:991px) {.inner {max-width:720px;}}
+/* ===== 공통 끝 ===== */
+
+
+/* ===== Part1 시작 ===== */
+
+/* ===== Part1 끝 ===== */
+
+
+
+/* ===== Part2 시작 ===== */
+
+/* ===== Part2 끝 ===== */
+
+
+
+/* ===== Part3 시작 ===== */
+
+/* ===== Part3 끝 ===== */
+
+
+
+/* ===== Part4 시작 ===== */
 .newsletter_ui {
     background-color:#f4f6f8;
     margin:70px;
@@ -18,12 +63,10 @@
 .newsletter_ui .left .top h2 {
     font-size:2rem;
     font-weight:700;
-    color:#37517e;
     margin-bottom:20px;
 }
 
 .newsletter_ui .left .top p {
-    color:#444;
     margin-bottom:30px;
 }
 
@@ -56,7 +99,6 @@
 
 .newsletter_ui .left .bottom #subscribe_btn:hover {
     background-color:#3995bf;
-    color:#fff;
 }
 
 .newsletter_ui .right {
@@ -67,7 +109,6 @@
     width:350px;
     max-width:100%;
 }
-
 
 /* 모바일 화면 */
 @media (max-width:767px) {
@@ -95,7 +136,6 @@
     }
 }
 
-
 /* 태블릿 화면 */
 @media (min-width:768px) and (max-width:991px) {
     .newsletter_ui {
@@ -112,3 +152,4 @@
         width:250px;
     }
 }
+/* ===== Part4 끝 ===== */
