@@ -1,0 +1,22 @@
+.asked .arrow {
+    width: 8px;
+    height: 8px;
+    border-top: 2px solid #444;
+    border-right: 2px solid #444;
+    transform: rotate(45deg);
+    transition: transform 0.3s;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+.asked details[open] .arrow {
+    transform: rotate(135deg);
+    border-color: #47b2e4;
+}
+
+.asked summary {
+    display: flex;
+    align-items: flex-start;
+    list-style: none;
+    cursor: pointer;
+}
