@@ -1,78 +1,13 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap');
+* {box-sizing:border-box;}
+html,body,header,main,section,footer,div,h1,h2,h3,h4,p,ul,li,a,span,img,label {
+    margin:0; padding:0;
 }
-
-
-html {
-  font-size: 16px;
-  scroll-behavior: smooth;
-  -webkit-text-size-adjust: 100%;
-}
-
 body {
-  min-height: 100vh;
-  line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+    background:#fff; color:#444;
+    font-family:'Open Sans', sans-serif; font-size:16px; line-height:1.5;
 }
-
-
-img,
-picture,
-video,
-canvas,
-svg {
-  display: block;
-  max-width: 100%;
-}
-
-
-ul,
-ol {
-  list-style: none;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-
-button,
-input,
-textarea,
-select {
-  font: inherit;
-  color: inherit;
-}
-
-button {
-  background: none;
-  border: none;
-  cursor: pointer;
-}
-
-textarea {
-  resize: vertical;
-}
-
-
-h1, h2, h3, h4, h5, h6 {
-  font-size: inherit;
-  font-weight: inherit;
-}
-
-
-table {
-  border-collapse: collapse;
-  border-spacing: 0;
-}
-
-hr {
-  border: 0;
-  border-top: 1px solid #e5e5e5;
-}
+h1,h2,h3,h4 {color:#37517e; font-family:'Jost', sans-serif; line-height:1.2;}
+ul,li {list-style:none;}
+a {color:#47b2e4; text-decoration:none;}
+img {display:block;}
