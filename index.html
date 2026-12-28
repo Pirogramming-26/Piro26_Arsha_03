@@ -6,23 +6,27 @@
     <title>Arsha Bootstrap Template Demo</title>
     <link rel="stylesheet" href="styles/reset.css">
     <link rel="stylesheet" href="styles/style.css">
-    <link rel="stylesheet" href="styles/styles_1.css">
     <link rel="stylesheet" href="styles/styles_2.css">
     <link rel="stylesheet" href="styles/styles_3.css">
     <link rel="stylesheet" href="styles/styles_4.css">
+    <link rel="stylesheet" href="styles/styles_1.css">
 </head>
 
 <body>
     <header class="site-header">
-        <div class="header-inner">
-            <p class="logo">
-                <img src="images/logo_ksh.png" alt="logo" width="100">
-            </p>
-            <div class="header-sizes">
-                <a href="#" class="sizes" aria-label="Desktop"></a>
-                <a href="#" class="sizes" aria-label="Tablet"></a>
-                <a href="#" class="sizes" aria-label="Mobile"></a>
-            </div>
+    <input type="radio" name="preview-mode" id="view-desktop" class="preview-radio" checked>
+    <input type="radio" name="preview-mode" id="view-tablet" class="preview-radio">
+    <input type="radio" name="preview-mode" id="view-mobile" class="preview-radio">
+
+    <div class="header-inner">
+        <p class="logo">
+            <img src="images/logo_ksh.png" alt="logo" width="100">
+        </p>
+        <div class="header-sizes">
+            <label for="view-desktop" class="sizes" aria-label="Desktop"></label>
+            <label for="view-tablet" class="sizes" aria-label="Tablet"></label>
+            <label for="view-mobile" class="sizes" aria-label="Mobile"></label>
+        </div>
 
             <div class="header-current">
                 <a href="#" class="nav-arrow prev" aria-label="Previous Template"></a>
