@@ -51,6 +51,10 @@
     border-radius:0;
     cursor:pointer;
     transition:0.3s;
+    font:inherit;
+    border:none;
+    box-shadow:none;
+    appearance:none;
 }
 
 .newsletter_ui .left .bottom #subscribe_btn:hover {
@@ -440,5 +444,295 @@
     background-color:#3995bf;
     cursor:pointer;
 }
-
 /** Contact 끝 **/
+
+
+/** Join Our Newsletter 및 footer 시작 **/
+/** Join Our Newsletter 시작 **/
+
+.join_newsletter {
+    background-color:#f4f6f8;
+    padding:40px 20px;
+}
+
+.join_newsletter .title {
+    text-align:center;
+}
+
+.join_newsletter .title h2 {
+    font-size:1.5rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.join_newsletter .title p {
+    margin-bottom:25px;
+}
+
+.join_newsletter .bottom {
+    display:flex;
+    justify-content:center;
+    max-width:600px;
+    margin:0 auto;
+    background-color:#fff;
+    border-radius:30px;
+    box-shadow:0 3px 10px #ddd;
+    overflow:hidden;
+}
+
+.join_newsletter .bottom input[id="join_email"] {
+    flex:1;
+    min-width:0;
+    padding:10px 20px;
+    border:none;
+    background:none;
+    font:inherit;
+}
+
+.join_newsletter .bottom #join_subscribe_btn {
+    background-color:#47b2e4;
+    color:#fff;
+    border:none;
+    border-radius:30px;
+    padding:12px 25px;
+    font:inherit;
+    transition:0.3s;
+}
+
+
+/** Footer 시작 **/
+/** Join Our Newsletter 시작 **/
+
+.join_newsletter {
+    background-color:#f4f6f8;
+    padding:40px 20px;
+}
+
+.join_newsletter .title {
+    text-align:center;
+}
+
+.join_newsletter .title h2 {
+    font-size:1.5rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.join_newsletter .title p {
+    margin-bottom:25px;
+}
+
+.join_newsletter .bottom {
+    display:flex;
+    justify-content:center;
+    max-width:600px;
+    margin:0 auto;
+    background-color:#fff;
+    border-radius:30px;
+    box-shadow:0 3px 10px #ddd;
+    overflow:hidden;
+}
+
+.join_newsletter .bottom input[id="join_email"] {
+    flex:1;
+    min-width:0;
+    padding:10px 20px;
+    border:none;
+    background:none;
+    font:inherit;
+}
+
+.join_newsletter .bottom button {
+    background-color:#47b2e4;
+    color:#fff;
+    border:none;
+    border-radius:30px;
+    padding:12px 25px;
+    font:inherit;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+
+/** Join Our Newsletter 및 footer 시작 **/
+.footer {
+    background-color:#fff;
+}
+
+.footer .footer_content {
+    display:flex;
+    justify-content:space-between;
+    gap:70px;
+    max-width:1280px;
+    margin:0 auto;
+    padding:50px 20px;
+}
+
+.footer .footer_content .left {
+    flex:1;
+}
+
+.footer .footer_content .left h2 {
+    font-size:1.8rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.footer .footer_content .left .address {
+    margin-bottom:20px;
+}
+
+.footer .footer_content .left p {
+    font-size:0.9rem;
+    line-height:1.7;
+}
+
+.footer .footer_content .right {
+    flex:3;
+    display:flex;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.footer .footer_content .right .link_and_services {
+    flex:1;
+}
+
+.footer .footer_content .right .link_and_services h3 {
+    font-size:1.0rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.footer .footer_content .right .link_and_services .link {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:12px;
+    font-size:1.0rem;
+}
+
+.footer .footer_content .right .link_and_services .link .direction {
+    color:#47b2e4;
+}
+
+.footer .footer_content .right .link_and_services .link span {
+    color:#888;
+}
+
+.footer .footer_content .right .link_and_services .link a {
+    color:#888;
+    transition:0.3s;
+}
+
+.footer .footer_content .right .follow {
+    flex:1.5;
+}
+
+.footer .footer_content .right .follow h3 {
+    font-size:1.1rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.footer .footer_content .right .follow p {
+    font-size:1.0rem;
+    margin-bottom:20px;
+}
+
+.footer .footer_content .right .follow .icons {
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.footer .footer_content .right .follow .icons a {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:40px;
+    height:40px;
+    border:1px solid #aaa;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+.footer .footer_content .right .follow .icons img {
+    width:16px;
+    height:16px;
+    filter:grayscale(1) brightness(0.7);
+    transition:0.3s;
+}
+
+.footer .copyright {
+    max-width:1280px;
+    margin:0 auto;
+    padding:25px 20px;
+    border-top:1px solid #ddd;
+    text-align:center;
+}
+
+.footer .copyright p {
+    font-size:1.0rem;
+    margin-bottom:5px;
+}
+
+.footer .copyright strong {
+    font-weight:700;
+}
+
+.footer .copyright a {
+    color:#47b2e4;
+}
+
+
+/* 모바일 화면 */
+@media (max-width:767px) {
+    .footer .footer_content {
+        flex-direction:column;
+        gap:30px;
+    }
+
+    .footer .footer_content .right {
+        flex-direction:column;
+        gap:30px;
+    }
+}
+
+/* 태블릿 화면 */
+@media (min-width:768px) and (max-width:991px) {
+    .footer .footer_content {
+        flex-direction:column;
+        gap:30px;
+    }
+}
+
+/** Hover**/
+.join_newsletter .bottom:focus-within {
+    outline:1px solid #47b2e4;
+}
+
+.join_newsletter .bottom input[id="join_email"]:focus {
+    outline:none;
+}
+
+.join_newsletter .bottom button:hover {
+    background-color:#3995bf;
+}
+
+.footer .footer_content .right .link_and_services .link a:hover {
+    color:#47b2e4;
+}
+
+.footer .footer_content .right .follow .icons a:hover {
+    border-color:#47b2e4;
+}
+
+.footer .footer_content .right .follow .icons a:hover img {
+    filter:none;
+}
+
+.footer .copyright a:hover {
+    color:#3995bf;
+}
+/** Join Our Newsletter 및 footer 끝 **/
