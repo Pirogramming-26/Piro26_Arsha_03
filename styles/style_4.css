@@ -217,3 +217,228 @@
     color:#47b2e4;
 }
 /** Recent Blog Posts 끝 **/
+
+
+/** Contact 시작 **/
+.contact {
+    padding-bottom:60px;
+}
+
+.contact fieldset {
+    border:none;
+}
+
+.contact legend {
+    display:none;
+}
+
+.contact .section_title {
+    margin-top:60px;
+}
+
+.contact .section_title h2 {}
+.contact .section_title p {}
+
+.contact .section_content {
+    display:flex;
+    justify-content:center;
+    gap:24px;
+    max-width:1280px;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+.contact .section_content .left {
+    flex:2;
+    min-width:0;
+    padding:30px;
+    border-top:3px solid #47b2e4;
+    border-bottom:3px solid #47b2e4;
+    box-shadow:0 3px 10px #ddd;
+}
+
+.contact .section_content .left .contact_info {}
+
+.contact .section_content .left .contact_info .content {
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:40px;
+    position:relative;
+}
+
+.contact .section_content .left .contact_info .content::before {
+    content:"";
+    position:absolute;
+    left:0;
+    top:50%;
+    transform:translateY(-50%);
+    width:44px;
+    height:44px;
+    background-color:#edf7fc;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+.contact .section_content .left .contact_info .content img {
+    width:20px;
+    height:20px;
+    margin:12px;
+    position:relative;
+}
+
+.contact .section_content .left .contact_info .content .info {}
+
+.contact .section_content .left .contact_info .content .info h3 {
+    font-size:1.2rem;
+    font-weight:700;
+    margin-bottom:5px;
+}
+
+.contact .section_content .left .contact_info .content .info p {
+    font-size:0.9rem;
+}
+
+.contact .section_content .left .map {}
+
+.contact .section_content .left .map iframe {
+    width:100%;
+    height:270px;
+    border:none;
+    display:block;
+}
+
+.contact .section_content .right {
+    flex:3;
+    min-width:0;
+    padding:30px;
+    border-top:3px solid #47b2e4;
+    border-bottom:3px solid #47b2e4;
+    box-shadow:0 3px 10px #ddd;
+}
+
+.contact .section_content .right form {}
+
+.contact .section_content .right form fieldset {
+    margin:0;
+    padding:0;
+    min-width:0;
+}
+
+.contact .section_content .right form fieldset label {
+    display:block;
+    margin-bottom:8px;
+}
+
+.contact .section_content .right form fieldset .user_info {
+    display:flex;
+    gap:24px;
+    margin-bottom:24px;
+}
+
+.contact .section_content .right form fieldset .user_info .name {
+    flex:1;
+    min-width:0;
+}
+
+.contact .section_content .right form fieldset .user_info .name input[id="name"] {
+    width:100%;
+    padding:8px 15px;
+    border:1px solid #ddd;
+    font:inherit;
+}
+
+.contact .section_content .right form fieldset .user_info .email {
+    flex:1;
+    min-width:0;
+}
+
+.contact .section_content .right form fieldset .user_info .email input[id="email"] {
+    width:100%;
+    padding:8px 15px;
+    border:1px solid #ddd;
+    font:inherit;
+}
+
+.contact .section_content .right form fieldset .message_info {}
+
+.contact .section_content .right form fieldset .message_info input[id="subject"] {
+    width:100%;
+    padding:8px 15px;
+    border:1px solid #ddd;
+    margin-bottom:24px;
+    font:inherit;
+}
+
+.contact .section_content .right form fieldset .message_info textarea[id="message"] {
+    width:100%;
+    height:220px;
+    padding:13px 15px;
+    border:1px solid #ddd;
+    font:inherit;
+}
+
+.contact .section_content .right form fieldset #send_btn {
+    display:block;
+    margin:24px auto 0;
+    padding:12px 30px;
+    background-color:#47b2e4;
+    color:#fff;
+    border:none;
+    border-radius:30px;
+    font:inherit;
+    transition:0.3s;
+}
+
+
+/* 모바일 화면 */
+@media (max-width:767px) {
+    .contact .section_content {
+        flex-direction:column;
+    }
+
+    .contact .section_content .left {
+        padding:20px;
+    }
+
+    .contact .section_content .right {
+        padding:20px;
+    }
+
+    .contact .section_content .right form fieldset .user_info {
+        flex-direction:column;
+    }
+}
+
+
+/* 태블릿 화면 */
+@media (min-width:768px) and (max-width:991px) {
+    .contact .section_content {
+        flex-direction:column;
+    }
+}
+
+
+/* Hover 및 Focus 효과 */
+.contact .section_content .left .contact_info .content:hover::before {
+    background-color:#47b2e4;
+}
+
+.contact .section_content .left .contact_info .content:hover img {
+    filter:brightness(0) invert(1);
+}
+
+.contact .section_content .right form fieldset .user_info .name input[id="name"]:focus,
+.contact .section_content .right form fieldset .user_info .email input[id="email"]:focus,
+.contact .section_content .right form fieldset .message_info input[id="subject"]:focus,
+.contact .section_content .right form fieldset .message_info textarea[id="message"]:focus {
+    border-color:#47b2e4;
+    outline:none;
+}
+
+.contact .section_content .right form fieldset #send_btn:hover {
+    background-color:#3995bf;
+    cursor:pointer;
+}
+
+/** Contact 끝 **/
