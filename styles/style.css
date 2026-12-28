@@ -22,3 +22,54 @@
 @media (max-width:1199px) {.inner {max-width:960px;}}
 @media (max-width:991px) {.inner {max-width:720px;}}
 /* ===== 공통 끝 ===== */
+
+
+/* 스크롤 화살표 시작 */
+html {
+    scroll-behavior: smooth;
+}
+
+.scroll-top {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #47b2e4;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    text-decoration: none;
+    z-index: 999;
+    transition: background-color 0.3s;
+}
+
+.scroll-top:hover {
+    background-color: #3296c4;
+    color: #fff;
+}
+
+@supports (animation-timeline: scroll()) {
+    .scroll-top {
+        animation: scroll-show 1s linear both;
+        animation-timeline: scroll(root);
+        animation-range: 100px 200px;
+    }
+}
+
+@keyframes scroll-show {
+    from {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    to {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* 스크롤 화살표 끝 */
