@@ -138,6 +138,24 @@
 .pf_link img {width:24px; height:24px; filter:grayscale(1) brightness(0.78); transition:0.3s;}
 .pf_link a:hover img {filter:none;}
 
+.pf_pop {
+    position:fixed; top:0; left:0; z-index:1100;
+    width:100%; height:100%;
+    display:flex; justify-content:center; align-items:center;
+    background:rgba(0,0,0,0.85);
+    opacity:0; visibility:hidden; transition:0.4s;
+}
+.pf_pop:target {opacity:1; visibility:visible;}
+.pop_bg {position:absolute; top:0; left:0; width:100%; height:100%;}
+.pop_box {position:relative; background:#fff; transform:scale(0.8); transition:0.4s;}
+.pf_pop:target .pop_box {transform:scale(1);}
+.pop_box img {max-width:90vw; max-height:75vh;}
+.pop_box h4 {padding:16px 20px; font-size:18px; font-weight:600;}
+.pop_close {
+    position:absolute; top:15px; right:25px;
+    color:#fff; font-size:40px; line-height:1;
+}
+
 @media (max-width:1199px) {
     .service_list {grid-template-columns:repeat(2, 1fr);}
     .step_img {height:240px;}
