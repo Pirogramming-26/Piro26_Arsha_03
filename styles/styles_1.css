@@ -1210,20 +1210,26 @@ body:has(#view-mobile:checked) .site-header .sizes:nth-child(3) {
   opacity: 1;
 }
 
+/* ===== 태블릿 미리보기 (768px) ===== */
 body:has(#view-tablet:checked) {
   background-color: #333333;
 }
 
-body:has(#view-tablet:checked) > *:not(.site-header) {
+body:has(#view-tablet:checked) > *:not(.site-header):not(.scroll-top) {
   max-width: 768px;
   width: 100%;
   margin-left: auto;
   margin-right: auto;
-  box-shadow: 0 0 24px rgba(0, 0, 0, 0.4);
+  box-shadow: none;
   overflow-x: clip;
   box-sizing: border-box;
 }
 
+body:has(#view-tablet:checked) .scroll-top {
+  right: calc(50% - 384px + 16px);
+}
+
+/* Part 1 - Tablet */
 body:has(#view-tablet:checked) .head-area {
   max-width: 768px;
   width: 100%;
@@ -1235,10 +1241,6 @@ body:has(#view-tablet:checked) .head-area {
 
 body:has(#view-tablet:checked) .head-area .site-name {
   font-size: 26px;
-}
-
-body:has(#view-tablet:checked) .head-area .nav-links {
-  display: none;
 }
 
 body:has(#view-tablet:checked) .head-area .startBtn {
@@ -1355,20 +1357,113 @@ body:has(#view-tablet:checked) .skills .skills-content h3 {
   font-size: 30px;
 }
 
+/* Part 2 - Tablet */
+body:has(#view-tablet:checked) .service_list {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+body:has(#view-tablet:checked) .step_list {
+  grid-template-columns: 1fr;
+}
+
+body:has(#view-tablet:checked) .step_img {
+  height: 220px;
+}
+
+body:has(#view-tablet:checked) .cta .inner {
+  flex-flow: column nowrap;
+  text-align: center;
+}
+
+body:has(#view-tablet:checked) .cta_text,
+body:has(#view-tablet:checked) .cta_btn_box {
+  width: 100%;
+}
+
+body:has(#view-tablet:checked) .pf_list,
+body:has(#view-tablet:checked) #pf_app:checked ~ .pf_list,
+body:has(#view-tablet:checked) #pf_card:checked ~ .pf_list,
+body:has(#view-tablet:checked) #pf_web:checked ~ .pf_list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-flow: dense;
+  aspect-ratio: auto;
+  margin: 0;
+}
+
+body:has(#view-tablet:checked) .pf_item {
+  position: static;
+  width: 100%;
+  transform: none !important;
+  transition: none;
+}
+
+body:has(#view-tablet:checked) .pf_item.tall {
+  grid-row: span 2;
+}
+
+body:has(#view-tablet:checked) #pf_app:checked ~ .pf_list .pf_item:not(.app),
+body:has(#view-tablet:checked) #pf_card:checked ~ .pf_list .pf_item:not(.card),
+body:has(#view-tablet:checked) #pf_web:checked ~ .pf_list .pf_item:not(.web) {
+  display: none;
+}
+
+/* Part 3 - Tablet */
+body:has(#view-tablet:checked) .team_cards {
+  grid-template-columns: 1fr;
+}
+
+body:has(#view-tablet:checked) .pricing_cards {
+  flex-direction: column;
+}
+
+body:has(#view-tablet:checked) .pricing_card {
+  width: 100%;
+}
+
+body:has(#view-tablet:checked) .asked .asks {
+  width: 100%;
+}
+
+/* Part 4 - Tablet */
+body:has(#view-tablet:checked) .recent_blog_posts .section_bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 0 24px;
+}
+
+body:has(#view-tablet:checked) .contact .section_content {
+  flex-direction: column;
+  padding: 0 24px;
+}
+
+body:has(#view-tablet:checked) .footer .footer_content {
+  flex-direction: column;
+  gap: 30px;
+  padding: 40px 24px;
+}
+
+/* ===== 모바일 미리보기 (430px) ===== */
 body:has(#view-mobile:checked) {
   background-color: #333333;
 }
 
-body:has(#view-mobile:checked) > *:not(.site-header) {
+body:has(#view-mobile:checked) > *:not(.site-header):not(.scroll-top) {
   max-width: 430px;
   width: 100%;
   margin-left: auto;
   margin-right: auto;
-  box-shadow: 0 0 24px rgba(0, 0, 0, 0.4);
+  box-shadow: none;
   overflow-x: clip;
   box-sizing: border-box;
 }
 
+body:has(#view-mobile:checked) .scroll-top {
+  right: calc(50% - 215px + 16px);
+}
+
+/* Part 1 - Mobile */
 body:has(#view-mobile:checked) .head-area {
   max-width: 430px;
   width: 100%;
@@ -1380,10 +1475,6 @@ body:has(#view-mobile:checked) .head-area {
 
 body:has(#view-mobile:checked) .head-area .site-name {
   font-size: 24px;
-}
-
-body:has(#view-mobile:checked) .head-area .nav-links {
-  display: none;
 }
 
 body:has(#view-mobile:checked) .head-area .startBtn {
@@ -1494,4 +1585,587 @@ body:has(#view-mobile:checked) .skills .skills-img img {
 body:has(#view-mobile:checked) .why-us .why-us-content h3,
 body:has(#view-mobile:checked) .skills .skills-content h3 {
   font-size: 26px;
+}
+
+/* Part 2 - Mobile */
+body:has(#view-mobile:checked) .service_list,
+body:has(#view-mobile:checked) .step_list {
+  grid-template-columns: 1fr;
+}
+
+body:has(#view-mobile:checked) .step_img {
+  height: 220px;
+}
+
+body:has(#view-mobile:checked) .cta .inner {
+  flex-flow: column nowrap;
+  text-align: center;
+}
+
+body:has(#view-mobile:checked) .cta_text,
+body:has(#view-mobile:checked) .cta_btn_box {
+  width: 100%;
+}
+
+body:has(#view-mobile:checked) .pf_list,
+body:has(#view-mobile:checked) #pf_app:checked ~ .pf_list,
+body:has(#view-mobile:checked) #pf_card:checked ~ .pf_list,
+body:has(#view-mobile:checked) #pf_web:checked ~ .pf_list {
+  display: grid;
+  grid-template-columns: 1fr;
+  aspect-ratio: auto;
+  margin: 0;
+}
+
+body:has(#view-mobile:checked) .pf_item {
+  position: static;
+  width: 100%;
+  transform: none !important;
+  transition: none;
+}
+
+body:has(#view-mobile:checked) .pf_item.tall {
+  grid-row: auto;
+}
+
+body:has(#view-mobile:checked) #pf_app:checked ~ .pf_list .pf_item:not(.app),
+body:has(#view-mobile:checked) #pf_card:checked ~ .pf_list .pf_item:not(.card),
+body:has(#view-mobile:checked) #pf_web:checked ~ .pf_list .pf_item:not(.web) {
+  display: none;
+}
+
+/* Part 3 - Mobile */
+body:has(#view-mobile:checked) .team_cards {
+  grid-template-columns: 1fr;
+}
+
+body:has(#view-mobile:checked) .team_card {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+body:has(#view-mobile:checked) .team_card .right {
+  width: 100%;
+}
+
+body:has(#view-mobile:checked) .team_card .role::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body:has(#view-mobile:checked) .team_card .icon {
+  justify-content: center;
+}
+
+body:has(#view-mobile:checked) .pricing_cards {
+  flex-direction: column;
+}
+
+body:has(#view-mobile:checked) .pricing_card {
+  width: 100%;
+  padding: 40px 28px;
+}
+
+body:has(#view-mobile:checked) .asked .asks {
+  width: 100%;
+}
+
+/* ===== 태블릿: CONTACT 상단 끊김 + 뉴스레터 세로 정렬 ===== */
+body:has(#view-tablet:checked) .contact {
+  padding-top: 60px;
+}
+
+body:has(#view-tablet:checked) .contact .section_title {
+  margin-top: 0;
+}
+
+body:has(#view-tablet:checked) .newsletter_ui {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 768px;
+  margin: 0 auto;
+  padding: 48px 32px 0;
+  border-radius: 0;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+body:has(#view-tablet:checked) .newsletter_ui .left {
+  width: 100%;
+  text-align: center;
+  padding-bottom: 36px;
+}
+
+body:has(#view-tablet:checked) .newsletter_ui .right {
+  width: 100%;
+  align-self: center;
+}
+
+body:has(#view-tablet:checked) .newsletter_ui .right img {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ===== 모바일: CONTACT 상단 끊김 + 뉴스레터 세로 정렬 ===== */
+body:has(#view-mobile:checked) .contact {
+  padding-top: 60px;
+}
+
+body:has(#view-mobile:checked) .contact .section_title {
+  margin-top: 0;
+}
+
+body:has(#view-mobile:checked) .newsletter_ui {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 40px 24px 0;
+  border-radius: 0;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+body:has(#view-mobile:checked) .newsletter_ui .left {
+  width: 100%;
+  text-align: center;
+  padding-bottom: 32px;
+}
+
+body:has(#view-mobile:checked) .newsletter_ui .right {
+  width: 100%;
+  align-self: center;
+}
+
+body:has(#view-mobile:checked) .newsletter_ui .right img {
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+body:has(#view-mobile:checked) .recent_blog_posts .section_bottom {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding: 0 20px;
+}
+
+body:has(#view-mobile:checked) .contact .section_content {
+  flex-direction: column;
+  padding: 0 20px;
+}
+
+body:has(#view-mobile:checked) .contact .section_content .left,
+body:has(#view-mobile:checked) .contact .section_content .right {
+  padding: 20px;
+}
+
+body:has(#view-mobile:checked) .contact .section_content .right form fieldset .user_info {
+  flex-direction: column;
+}
+
+body:has(#view-mobile:checked) .footer .footer_content {
+  flex-direction: column;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+body:has(#view-mobile:checked) .footer .footer_content .right {
+  flex-direction: column;
+  gap: 30px;
+}
+
+
+
+body:has(#view-tablet:checked) .work_process,
+body:has(#view-tablet:checked) .portfolio,
+body:has(#view-tablet:checked) .team,
+body:has(#view-tablet:checked) .testimonials,
+body:has(#view-tablet:checked) .contact,
+body:has(#view-mobile:checked) .work_process,
+body:has(#view-mobile:checked) .portfolio,
+body:has(#view-mobile:checked) .team,
+body:has(#view-mobile:checked) .testimonials,
+body:has(#view-mobile:checked) .contact {
+  background-color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#about,
+#services,
+#portfolio,
+#team,
+#pricing,
+#blog,
+#contact {
+  scroll-margin-top: 96px;
+}
+
+
+.mobile-menu-check,
+.mobile-nav-toggle,
+.mobile-nav-close {
+  display: none;
+  pointer-events: none;
+}
+
+
+
+body:has(#view-tablet:checked) .head-area,
+body:has(#view-mobile:checked) .head-area {
+  overflow: visible !important;
+  z-index: 9999 !important;
+}
+
+
+
+body:has(#view-tablet:checked) .mobile-nav-toggle,
+body:has(#view-mobile:checked) .mobile-nav-toggle {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-left: 14px;
+  cursor: pointer;
+  pointer-events: auto !important;
+  position: relative;
+  z-index: 10000;
+}
+
+body:has(#view-tablet:checked) .mobile-nav-toggle span,
+body:has(#view-tablet:checked) .mobile-nav-toggle span::before,
+body:has(#view-tablet:checked) .mobile-nav-toggle span::after,
+body:has(#view-mobile:checked) .mobile-nav-toggle span,
+body:has(#view-mobile:checked) .mobile-nav-toggle span::before,
+body:has(#view-mobile:checked) .mobile-nav-toggle span::after {
+  content: "";
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  position: absolute;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+body:has(#view-tablet:checked) .mobile-nav-toggle span::before,
+body:has(#view-mobile:checked) .mobile-nav-toggle span::before {
+  top: -7px;
+}
+
+body:has(#view-tablet:checked) .mobile-nav-toggle span::after,
+body:has(#view-mobile:checked) .mobile-nav-toggle span::after {
+  top: 7px;
+}
+
+
+
+body:has(#view-tablet:checked) .head-area:has(#mobile-nav:target) .mobile-nav-toggle,
+body:has(#view-mobile:checked) .head-area:has(#mobile-nav:target) .mobile-nav-toggle {
+  display: none !important;
+}
+
+body:has(#view-tablet:checked) .head-area:has(#mobile-nav:target) .mobile-nav-close,
+body:has(#view-mobile:checked) .head-area:has(#mobile-nav:target) .mobile-nav-close {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-left: 14px;
+  position: relative;
+  z-index: 10000 !important;
+  cursor: pointer;
+  pointer-events: auto !important;
+}
+
+body:has(#view-tablet:checked) .mobile-nav-close span::before,
+body:has(#view-tablet:checked) .mobile-nav-close span::after,
+body:has(#view-mobile:checked) .mobile-nav-close span::before,
+body:has(#view-mobile:checked) .mobile-nav-close span::after {
+  content: "";
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  position: absolute;
+  top: 50%;
+  left: 3px;
+}
+
+body:has(#view-tablet:checked) .mobile-nav-close span::before,
+body:has(#view-mobile:checked) .mobile-nav-close span::before {
+  transform: rotate(45deg);
+}
+
+body:has(#view-tablet:checked) .mobile-nav-close span::after,
+body:has(#view-mobile:checked) .mobile-nav-close span::after {
+  transform: rotate(-45deg);
+}
+
+
+
+body:has(#view-tablet:checked) .head-area:has(#mobile-nav:target)::before,
+body:has(#view-mobile:checked) .head-area:has(#mobile-nav:target)::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(33, 37, 41, 0.78);
+  z-index: 1 !important;
+  pointer-events: none !important;
+}
+
+
+
+body:has(#view-tablet:checked) .head-area .nav-links,
+body:has(#view-mobile:checked) .head-area .nav-links {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 16px;
+  right: 16px;
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 12px 0;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+}
+
+body:has(#view-tablet:checked) #mobile-nav:target,
+body:has(#view-mobile:checked) #mobile-nav:target {
+  display: block !important;
+  z-index: 9999 !important;
+  pointer-events: auto !important;
+}
+
+body:has(#view-tablet:checked) .head-area .nav-links > ul,
+body:has(#view-mobile:checked) .head-area .nav-links > ul {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+body:has(#view-tablet:checked) .head-area .nav-links a,
+body:has(#view-mobile:checked) .head-area .nav-links a {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #37517e;
+  justify-content: space-between;
+  pointer-events: auto !important;
+}
+
+
+
+body:has(#view-tablet:checked) .head-area .nav-links > ul > li:first-child > a,
+body:has(#view-tablet:checked) .head-area .nav-links a:hover,
+body:has(#view-mobile:checked) .head-area .nav-links > ul > li:first-child > a,
+body:has(#view-mobile:checked) .head-area .nav-links a:hover {
+  color: #47b2e4;
+}
+
+
+body:has(#view-tablet:checked) .head-area .toggle-dropdown,
+body:has(#view-tablet:checked) .head-area .toggle-dropdown2,
+body:has(#view-mobile:checked) .head-area .toggle-dropdown,
+body:has(#view-mobile:checked) .head-area .toggle-dropdown2 {
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(71, 178, 228, 0.12);
+  transform: none;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  pointer-events: auto !important;
+  flex-shrink: 0;
+  transition: background-color 0.25s ease;
+}
+
+body:has(#view-tablet:checked) .head-area .toggle-dropdown::after,
+body:has(#view-tablet:checked) .head-area .toggle-dropdown2::after,
+body:has(#view-mobile:checked) .head-area .toggle-dropdown::after,
+body:has(#view-mobile:checked) .head-area .toggle-dropdown2::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1.8px solid #37517e;
+  border-bottom: 1.8px solid #37517e;
+  transform: rotate(45deg);
+  margin-top: -2px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+
+
+body:has(#view-tablet:checked) .head-area .dropdown:hover > ul,
+body:has(#view-mobile:checked) .head-area .dropdown:hover > ul {
+  display: none;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+body:has(#view-tablet:checked) .head-area .dropdown > ul,
+body:has(#view-mobile:checked) .head-area .dropdown > ul {
+  position: static;
+  display: none;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 6px;
+  box-shadow: none;
+  margin: 6px 20px 10px;
+  padding: 6px 0;
+}
+
+body:has(#view-tablet:checked) .head-area #m-dropdown-toggle:checked ~ ul,
+body:has(#view-mobile:checked) .head-area #m-dropdown-toggle:checked ~ ul,
+body:has(#view-tablet:checked) .head-area #m-deep-dropdown-toggle:checked ~ ul,
+body:has(#view-mobile:checked) .head-area #m-deep-dropdown-toggle:checked ~ ul {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+
+
+body:has(#view-tablet:checked) .head-area #m-dropdown-toggle:checked ~ a,
+body:has(#view-mobile:checked) .head-area #m-dropdown-toggle:checked ~ a,
+body:has(#view-tablet:checked) .head-area #m-deep-dropdown-toggle:checked ~ a,
+body:has(#view-mobile:checked) .head-area #m-deep-dropdown-toggle:checked ~ a {
+  color: #47b2e4;
+}
+
+body:has(#view-tablet:checked) .head-area #m-dropdown-toggle:checked ~ a .toggle-dropdown,
+body:has(#view-mobile:checked) .head-area #m-dropdown-toggle:checked ~ a .toggle-dropdown,
+body:has(#view-tablet:checked) .head-area #m-deep-dropdown-toggle:checked ~ a .toggle-dropdown2,
+body:has(#view-mobile:checked) .head-area #m-deep-dropdown-toggle:checked ~ a .toggle-dropdown2 {
+  background-color: #47b2e4;
+}
+
+body:has(#view-tablet:checked) .head-area #m-dropdown-toggle:checked ~ a .toggle-dropdown::after,
+body:has(#view-mobile:checked) .head-area #m-dropdown-toggle:checked ~ a .toggle-dropdown::after,
+body:has(#view-tablet:checked) .head-area #m-deep-dropdown-toggle:checked ~ a .toggle-dropdown2::after,
+body:has(#view-mobile:checked) .head-area #m-deep-dropdown-toggle:checked ~ a .toggle-dropdown2::after {
+  border-color: #ffffff;
+  transform: rotate(-135deg);
+  margin-top: 3px;
+}
+
+
+
+body:has(#view-tablet:checked) .head-area:has(#mobile-nav:target) .startBtn,
+body:has(#view-mobile:checked) .head-area:has(#mobile-nav:target) .startBtn {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* ===== 데스크톱: 메뉴 hover 시 하늘색 + Dropdown / Deep Dropdown 열림 ===== */
+.head-area .nav-links > ul > li > a:hover,
+.head-area .nav-links > ul > li:hover > a,
+.head-area .dropdown > ul a:hover,
+.head-area .dropdown > ul li:hover > a {
+  color: #47b2e4;
+}
+
+.head-area .toggle-dropdown,
+.head-area .toggle-dropdown2 {
+  pointer-events: none;
+}
+
+.head-area .dropdown > ul {
+  display: block;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: auto;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 9999;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.head-area .dropdown:hover > ul {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.head-area .dropdown .dropdown > ul {
+  top: 0;
+  right: 100%;
+  left: auto;
+}
+
+.head-area .dropdown .dropdown:hover > ul {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+/* 태블릿 & 모바일: Get Started 오른쪽에 햄버거(≡) / 닫기(×) 배치 */
+body:has(#view-tablet:checked) .head-area .startBtn,
+body:has(#view-mobile:checked) .head-area .startBtn {
+  order: 2;
+}
+
+body:has(#view-tablet:checked) .mobile-nav-toggle,
+body:has(#view-mobile:checked) .mobile-nav-toggle,
+body:has(#view-tablet:checked) .mobile-nav-close,
+body:has(#view-mobile:checked) .mobile-nav-close {
+  order: 3;
+}
+/* ===== 메뉴 열렸을 때 최종 보정 (맨 위 화살표 최상단 / 스크롤·클릭 잠금) ===== */
+
+
+
+.scroll-top {
+  z-index: 10001 !important;
+}
+
+
+body:has(#mobile-nav:target) {
+  overflow: hidden !important;
+}
+
+
+body:has(#view-tablet:checked) #mobile-nav:target,
+body:has(#view-mobile:checked) #mobile-nav:target {
+  overscroll-behavior: contain;
+}
+
+
+body:has(#view-tablet:checked) .head-area:has(#mobile-nav:target)::before,
+body:has(#view-mobile:checked) .head-area:has(#mobile-nav:target)::before {
+  pointer-events: auto !important;
+}
+
+
+body:has(#view-tablet:checked) .head-area:has(#mobile-nav:target) .site-name,
+body:has(#view-mobile:checked) .head-area:has(#mobile-nav:target) .site-name {
+  opacity: 0.35;
+  pointer-events: none !important;
 }

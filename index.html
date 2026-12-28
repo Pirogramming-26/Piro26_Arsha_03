@@ -39,7 +39,7 @@
                     <img src="images/external-link_ksh.png" alt="external link">
                 </a>
                 <a href="#" class="btn-download">
-                    <img src="images/download_ksh.png" class="download-icon" alt="">
+                    <img src="images/download_ksh.svg" class="download-icon" alt="">
                     <span>DOWNLOAD</span>
                 </a>
             </div>
@@ -47,56 +47,55 @@
     </header>
 
 
-    <div class="head-area">
-        
-        <h1 class="site-name"><a href="index.html">ARSHA</a></h1>
-
-
-        <div class="nav-links"> 
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Portfolio</a></li>
-                <li><a href="#">Team</a></li>
-                <li><a href="#">Pricing</a></li>
-                <li><a href="#">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#">
-                        <span>Dropdown</span>
-                        <div class="toggle-dropdown"></div>
-                    </a>
-                    <ul>
-                        <li>
-                            <a href="#">Dropdown 1</a>
-                        </li>
-                        <li class="dropdown">
-                            <a href="#">
+<div class="head-area">
+    <h1 class="site-name"><a href="#home">ARSHA</a></h1>
+    <a href="#mobile-nav" class="mobile-nav-toggle" aria-label="Open Menu"><span></span></a>
+    <a href="#close" class="mobile-nav-close" aria-label="Close Menu"><span></span></a>
+    <div class="nav-links" id="mobile-nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li class="dropdown">
+                <input type="checkbox" id="m-dropdown-toggle" class="mobile-menu-check">
+                <a href="#">
+                    <span>Dropdown</span>
+                    <label for="m-dropdown-toggle" class="toggle-dropdown" aria-label="Toggle Dropdown"></label>
+                </a>
+                <ul>
+                    <li><a href="#">Dropdown 1</a></li>
+                    <li class="dropdown">
+                        <input type="checkbox" id="m-deep-dropdown-toggle" class="mobile-menu-check">
+                        <a href="#">
                             <span>Deep Dropdown</span>
-                            <div class="toggle-dropdown2"></div>
-                            </a>
-                            <ul>
-                                <li><a href="#">Deep Dropdown 1</a></li>
-                                <li><a href="#">Deep Dropdown 2</a></li>
-                                <li><a href="#">Deep Dropdown 3</a></li>
-                                <li><a href="#">Deep Dropdown 4</a></li>
-                                <li><a href="#">Deep Dropdown 5</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="#">Dropdown 2</a></li>
-                        <li><a href="#">Dropdown 3</a></li>
-                        <li><a href="#">Dropdown 4</a></li>
-                    </ul>
-                </li>
-                <li>
-                    <a href="#">Contact</a>
-                </li>
-            </ul>
-        </div>
-        <a class="startBtn" href="#">Get Started</a>
+                            <label for="m-deep-dropdown-toggle" class="toggle-dropdown2" aria-label="Toggle Deep Dropdown"></label>
+                        </a>
+                        <ul>
+                            <li><a href="#">Deep Dropdown 1</a></li>
+                            <li><a href="#">Deep Dropdown 2</a></li>
+                            <li><a href="#">Deep Dropdown 3</a></li>
+                            <li><a href="#">Deep Dropdown 4</a></li>
+                            <li><a href="#">Deep Dropdown 5</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Dropdown 2</a></li>
+                    <li><a href="#">Dropdown 3</a></li>
+                    <li><a href="#">Dropdown 4</a></li>
+                </ul>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
     </div>
 
-    <div class="home-intro">
+    <a class="startBtn" href="#about">Get Started</a>
+</div>
+
+
+    <div class="home-intro" id="home">
         <p><strong>Better Solutions For Your Business</strong></p>
         <p>We are team of talented designers making websites with Bootstrap</p>
         <a class="startBtn2" href="#">Get Started</a>
@@ -604,7 +603,7 @@
     <!-- part3 -->
 
     <!-- Team 영역 -->
-        <section class="team section">
+        <section id="team" class="team section">
     <div class="inner">
         <div class="section_title">
             <h2>Team</h2>
@@ -690,7 +689,7 @@
     </section>
 
 
-    <section class="pricing section">
+    <section id="pricing" class="pricing section">
     <div class="inner">
         <div class="section_title"> 
             <h2>pricing</h2>
@@ -910,7 +909,7 @@
 
 
     <!-- Recent Blog Posts 시작 -->
-    <section class = "recent_blog_posts">
+    <section id="blog" class = "recent_blog_posts">
         <div class = "section_title">
             <h2>Recent Blog Posts</h2>
             <p>Necessitatibus eius consequatur ex aliquid fuga eum 
@@ -980,7 +979,7 @@
 
 
     <!-- Contact 시작 -->
-    <section class = "contact">
+    <section id="contact" class = "contact">
         <div class = "section_title">
             <h2>Contact</h2>
             <p>Necessitatibus eius consequatur ex aliquid fuga eum 
