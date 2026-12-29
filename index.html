@@ -6,43 +6,1138 @@
     <title>Arsha Bootstrap Template Demo</title>
     <link rel="stylesheet" href="styles/reset.css">
     <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/styles_2.css">
+    <link rel="stylesheet" href="styles/styles_3.css">
+    <link rel="stylesheet" href="styles/styles_4.css">
+    <link rel="stylesheet" href="styles/styles_1.css">
 </head>
 
-    //Part1 담당 여기부터~~
 <body>
-    <header>
+    <header class="site-header">
+    <input type="radio" name="preview-mode" id="view-desktop" class="preview-radio" checked>
+    <input type="radio" name="preview-mode" id="view-tablet" class="preview-radio">
+    <input type="radio" name="preview-mode" id="view-mobile" class="preview-radio">
 
+    <div class="header-inner">
+        <p class="logo">
+            <img src="images/logo_ksh.png" alt="logo" width="100">
+        </p>
+        <div class="header-sizes">
+            <label for="view-desktop" class="sizes" aria-label="Desktop"></label>
+            <label for="view-tablet" class="sizes" aria-label="Tablet"></label>
+            <label for="view-mobile" class="sizes" aria-label="Mobile"></label>
+        </div>
+
+            <div class="header-current">
+                <a href="#" class="nav-arrow prev" aria-label="Previous Template"></a>
+                <span class="template-name">Arsha</span>
+                <a href="#" class="nav-arrow next" aria-label="Next Template"></a>
+            </div>
+
+            <div class="header-actions">
+                <a href="#" class="btn-external" aria-label="Hide demo bar">
+                    <img src="images/external-link_ksh.png" alt="external link">
+                </a>
+                <a href="#" class="btn-download">
+                    <img src="images/download_ksh.svg" class="download-icon" alt="">
+                    <span>DOWNLOAD</span>
+                </a>
+            </div>
+        </div>
     </header>
 
-    <main class="main">
+
+<div class="head-area">
+    <h1 class="site-name"><a href="#home">ARSHA</a></h1>
+    <a href="#mobile-nav" class="mobile-nav-toggle" aria-label="Open Menu"><span></span></a>
+    <a href="#close" class="mobile-nav-close" aria-label="Close Menu"><span></span></a>
+    <div class="nav-links" id="mobile-nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li class="dropdown">
+                <input type="checkbox" id="m-dropdown-toggle" class="mobile-menu-check">
+                <a href="#">
+                    <span>Dropdown</span>
+                    <label for="m-dropdown-toggle" class="toggle-dropdown" aria-label="Toggle Dropdown"></label>
+                </a>
+                <ul>
+                    <li><a href="#">Dropdown 1</a></li>
+                    <li class="dropdown">
+                        <input type="checkbox" id="m-deep-dropdown-toggle" class="mobile-menu-check">
+                        <a href="#">
+                            <span>Deep Dropdown</span>
+                            <label for="m-deep-dropdown-toggle" class="toggle-dropdown2" aria-label="Toggle Deep Dropdown"></label>
+                        </a>
+                        <ul>
+                            <li><a href="#">Deep Dropdown 1</a></li>
+                            <li><a href="#">Deep Dropdown 2</a></li>
+                            <li><a href="#">Deep Dropdown 3</a></li>
+                            <li><a href="#">Deep Dropdown 4</a></li>
+                            <li><a href="#">Deep Dropdown 5</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Dropdown 2</a></li>
+                    <li><a href="#">Dropdown 3</a></li>
+                    <li><a href="#">Dropdown 4</a></li>
+                </ul>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <a class="startBtn" href="#about">Get Started</a>
+</div>
 
 
-    // ~~ 여기까지 Part1 담당
+    <div class="home-intro" id="home">
+        <p><strong>Better Solutions For Your Business</strong></p>
+        <p>We are team of talented designers making websites with Bootstrap</p>
+        <a class="startBtn2" href="#">Get Started</a>
+        <a class="watch-video" href="#">Watch Video</a>
+
+        <div class="main-animated">
+            <img src="images/intro_ksh.png" class="intro-animated" alt="Arsha intro illustration">
+        </div>
+    </div>
+
+    <section id="clients" class="clients">
+        <div class="container">
+            <div class="clients-viewport">
+                <div class="clients-track">
+                    <div class="client-item"><img src="images/clients-1_ksh.webp" alt="client 1"></div>
+                    <div class="client-item"><img src="images/clients-2_ksh.webp" alt="client 2"></div>
+                    <div class="client-item"><img src="images/clients-3_ksh.webp" alt="client 3"></div>
+                    <div class="client-item"><img src="images/clients-4_ksh.webp" alt="client 4"></div>
+                    <div class="client-item"><img src="images/clients-5_ksh.webp" alt="client 5"></div>
+                    <div class="client-item"><img src="images/clients-6_ksh.webp" alt="client 6"></div>
+                    <div class="client-item"><img src="images/clients-7_ksh.webp" alt="client 7"></div>
+                    <div class="client-item"><img src="images/clients-8_ksh.webp" alt="client 8"></div>
+
+
+                    <div class="client-item" aria-hidden="true"><img src="images/clients-1_ksh.webp" alt=""></div>
+                    <div class="client-item" aria-hidden="true"><img src="images/clients-2_ksh.webp" alt=""></div>
+                    <div class="client-item" aria-hidden="true"><img src="images/clients-3_ksh.webp" alt=""></div>
+                    <div class="client-item" aria-hidden="true"><img src="images/clients-4_ksh.webp" alt=""></div>
+                    <div class="client-item" aria-hidden="true"><img src="images/clients-5_ksh.webp" alt=""></div>
+                    <div class="client-item" aria-hidden="true"><img src="images/clients-6_ksh.webp" alt=""></div>
+                    <div class="client-item" aria-hidden="true"><img src="images/clients-7_ksh.webp" alt=""></div>
+                    <div class="client-item" aria-hidden="true"><img src="images/clients-8_ksh.webp" alt=""></div>
+                </div>
+            </div>  
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>ABOUT US</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-left">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <ul>
+                        <li>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                        <li>Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                        <li>Ullamco laboris nisi ut aliquip ex ea commodo</li>
+                    </ul>
+                </div>
+
+                <div class="about-right">
+                    <p>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                    <a href="#" class="read-more">
+                        <span>Read More</span>
+                        <span class="arrow-right" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <div class="why-us-grid">
+                <div class="why-us-content">
+                    <h3>Eum ipsam laborum deleniti <strong>velit pariatur architecto aut nihil</strong></h3>
+                    <p class="why-us-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit</p>
+
+                    <div class="faq-container">
+                        <details class="faq-item" open>
+                            <summary>
+                                <span class="faq-num">01</span>
+                                <span class="faq-question">Non consectetur a erat nam at lectus urna duis?</span>
+                                <span class="faq-toggle" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq-content">
+                                <p>Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>
+                                <span class="faq-num">02</span>
+                                <span class="faq-question">Feugiat scelerisque varius morbi enim nunc faucibus a pellentesque?</span>
+                                <span class="faq-toggle" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq-content">
+                                <p>Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa tincidunt dui.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>
+                                <span class="faq-num">03</span>
+                                <span class="faq-question">Dolor sit amet consectetur adipiscing elit pellentesque?</span>
+                                <span class="faq-toggle" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq-content">
+                                <p>Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit. Rutrum tellus pellentesque eu tincidunt. Lectus urna duis convallis convallis tellus. Urna molestie at elementum eu facilisis sed odio morbi quis</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="why-us-img">
+                    <img src="images/why-us_ksh.png" alt="why us illustration">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="skills-grid">
+                <div class="skills-img">
+                    <img src="images/illustration_ksh.webp" alt="skills illustration">
+                </div>
+
+                <div class="skills-content">
+                    <h3>Voluptatem dignissimos provident quasi corporis voluptas</h3>
+                    <p class="skills-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+                    <div class="skills-list">
+                        <div class="progress">
+                            <span class="skill"><span>HTML</span> <i class="val">100%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="width: 100%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>JAVASCRIPT</span> <i class="val">75%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="width: 75%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>PHOTOSHOP</span> <i class="val">55%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="width: 55%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
 
 
-    //Part2 담당 여기부터~~
-
-    // ~~ 여기까지 Part2 담당
 
 
 
 
-    //Part3 담당 여기부터~~
-
-    // ~~ 여기까지 Part3 담당
 
 
+    <!--~~ 여기까지 Part1 담당 --> 
 
 
-    //Part4 담당 여기부터~~
 
-    </main>
-    <footer>
+    <!-- Part2 담당 시작 -->
 
+    <section id="services" class="section services">
+        <div class="inner">
+            <div class="section_title">
+                <h2>Services</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div>
+            <div class="service_list">
+                <div class="service_item">
+                    <img src="images/activity_kms.svg" alt="">
+                    <div class="service_text">
+                        <h4><a href="#services">Lorem Ipsum</a></h4>
+                        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                    </div>
+                </div>
+                <div class="service_item">
+                    <img src="images/bounding-box-circles_kms.svg" alt="">
+                    <div class="service_text">
+                        <h4><a href="#services">Sed ut perspici</a></h4>
+                        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore</p>
+                    </div>
+                </div>
+                <div class="service_item">
+                    <img src="images/calendar4-week_kms.svg" alt="">
+                    <div class="service_text">
+                        <h4><a href="#services">Magni Dolores</a></h4>
+                        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia</p>
+                    </div>
+                </div>
+                <div class="service_item">
+                    <img src="images/broadcast_kms.svg" alt="">
+                    <div class="service_text">
+                        <h4><a href="#services">Nemo Enim</a></h4>
+                        <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work_process" class="section work_process">
+        <div class="inner">
+            <div class="section_title">
+                <h2>Work Process</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div>
+            <div class="step_list">
+                <div class="step_item">
+                    <div class="step_img">
+                        <img src="images/steps-1_kms.png" alt="Step 1">
+                    </div>
+                    <div class="step_content">
+                        <div class="step_num">01</div>
+                        <div class="step_text">
+                            <h3>Research &amp; Analysis</h3>
+                            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione.</p>
+                            <ul>
+                                <li><img src="images/check-circle_kms.svg" alt="">Market Research</li>
+                                <li><img src="images/check-circle_kms.svg" alt="">Data Analysis</li>
+                                <li><img src="images/check-circle_kms.svg" alt="">User Feedback</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="step_item">
+                    <div class="step_img">
+                        <img src="images/steps-2_kms.png" alt="Step 2">
+                    </div>
+                    <div class="step_content">
+                        <div class="step_num">02</div>
+                        <div class="step_text">
+                            <h3>Design &amp; Planning</h3>
+                            <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.</p>
+                            <ul>
+                                <li><img src="images/check-circle_kms.svg" alt="">Wireframing</li>
+                                <li><img src="images/check-circle_kms.svg" alt="">UI/UX Design</li>
+                                <li><img src="images/check-circle_kms.svg" alt="">Prototyping</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="step_item">
+                    <div class="step_img">
+                        <img src="images/steps-3_kms.png" alt="Step 3">
+                    </div>
+                    <div class="step_content">
+                        <div class="step_num">03</div>
+                        <div class="step_text">
+                            <h3>Development &amp; Launch</h3>
+                            <p>Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil.</p>
+                            <ul>
+                                <li><img src="images/check-circle_kms.svg" alt="">Development</li>
+                                <li><img src="images/check-circle_kms.svg" alt="">Testing</li>
+                                <li><img src="images/check-circle_kms.svg" alt="">Deployment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta">
+        <div class="inner">
+            <div class="cta_text">
+                <h3>Call To Action</h3>
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+            <div class="cta_btn_box">
+                <a href="#cta" class="cta_btn">Call To Action</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+        <div class="inner">
+            <div class="section_title">
+                <h2>Portfolio</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div>
+
+            <input type="radio" name="pf" id="pf_all" class="pf_radio" checked>
+            <input type="radio" name="pf" id="pf_app" class="pf_radio">
+            <input type="radio" name="pf" id="pf_card" class="pf_radio">
+            <input type="radio" name="pf" id="pf_web" class="pf_radio">
+
+            <div class="pf_filter">
+                <label for="pf_all">All</label>
+                <label for="pf_app">App</label>
+                <label for="pf_card">Card</label>
+                <label for="pf_web">Web</label>
+            </div>
+
+            <div class="pf_list">
+                <div class="pf_item app app1 tall">
+                    <div class="pf_box">
+                        <img src="images/portfolio-portrait-1_kms.png" alt="App 1">
+                        <div class="pf_info">
+                            <h4>App 1</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_app1" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pf_item card card1">
+                    <div class="pf_box">
+                        <img src="images/portfolio-1_kms.png" alt="Product 1">
+                        <div class="pf_info">
+                            <h4>Product 1</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_card1" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pf_item web web1">
+                    <div class="pf_box">
+                        <img src="images/portfolio-3_kms.png" alt="Branding 1">
+                        <div class="pf_info">
+                            <h4>Branding 1</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_web1" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pf_item app app2">
+                    <div class="pf_box">
+                        <img src="images/portfolio-4_kms.png" alt="App 2">
+                        <div class="pf_info">
+                            <h4>App 2</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_app2" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pf_item card card2 tall">
+                    <div class="pf_box">
+                        <img src="images/portfolio-portrait-2_kms.png" alt="Product 2">
+                        <div class="pf_info">
+                            <h4>Product 2</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_card2" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pf_item web web2 tall">
+                    <div class="pf_box">
+                        <img src="images/portfolio-portrait-3_kms.png" alt="Branding 2">
+                        <div class="pf_info">
+                            <h4>Branding 2</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_web2" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pf_item app app3">
+                    <div class="pf_box">
+                        <img src="images/portfolio-7_kms.png" alt="App 3">
+                        <div class="pf_info">
+                            <h4>App 3</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_app3" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pf_item card card3">
+                    <div class="pf_box">
+                        <img src="images/portfolio-8_kms.png" alt="Product 3">
+                        <div class="pf_info">
+                            <h4>Product 3</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_card3" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pf_item web web3">
+                    <div class="pf_box">
+                        <img src="images/portfolio-9_kms.png" alt="Branding 3">
+                        <div class="pf_info">
+                            <h4>Branding 3</h4>
+                            <p>Lorem ipsum, dolor sit</p>
+                            <div class="pf_link">
+                                <a href="#pop_web3" title="크게 보기"><img src="images/zoom-in_kms.svg" alt="크게 보기"></a>
+                                <a href="#portfolio" title="자세히 보기"><img src="images/link-45deg_kms.svg" alt="자세히 보기"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="pop_app1" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-portrait-1_kms.png" alt="App 1">
+                <h4>App 1</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+        <div id="pop_card1" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-1_kms.png" alt="Product 1">
+                <h4>Product 1</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+        <div id="pop_web1" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-3_kms.png" alt="Branding 1">
+                <h4>Branding 1</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+        <div id="pop_app2" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-4_kms.png" alt="App 2">
+                <h4>App 2</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+        <div id="pop_card2" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-portrait-2_kms.png" alt="Product 2">
+                <h4>Product 2</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+        <div id="pop_web2" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-portrait-3_kms.png" alt="Branding 2">
+                <h4>Branding 2</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+        <div id="pop_app3" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-7_kms.png" alt="App 3">
+                <h4>App 3</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+        <div id="pop_card3" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-8_kms.png" alt="Product 3">
+                <h4>Product 3</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+        <div id="pop_web3" class="pf_pop">
+            <a href="#pf_close" class="pop_bg"></a>
+            <div class="pop_box">
+                <img src="images/portfolio-9_kms.png" alt="Branding 3">
+                <h4>Branding 3</h4>
+            </div>
+            <a href="#pf_close" class="pop_close">×</a>
+        </div>
+    </section>
+
+    <!-- Part2 담당 끝 -->
+
+
+
+
+    <!-- part3 -->
+
+    <!-- Team 영역 -->
+        <section id="team" class="team section">
+    <div class="inner">
+        <div class="section_title">
+            <h2>Team</h2>
+            <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+        </div>
+        <div class="team_cards"> 
+            <div class="team_card">
+                <div class="left">
+                    <img src="./images/team.person1.hyoju.png" alt="team_person1">
+                </div>
+                <div class="right">
+                    <h3>Walter White</h3>
+                    <span class="role">Chief Executive Officer</span>
+                    <p>Explicabo voluptatem mollitia et repellat qui dolorum quasi</p>
+                    <div class="icon">
+                        <a href="#"><img src="./images/twitter-x.hyoju.svg" alt="x"></a>
+                        <a href="#"><img src="./images/facebook.hyoju.svg" alt="facebook"></a>
+                        <a href="#"><img src="./images/instagram.hyoju.svg" alt="instagram"></a>
+                        <a href="#"><img src="./images/linkedin.hyoju.svg" alt="linkedin"></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="team_card">
+                <div class="left">
+                    <img src="./images/team.person2.hyoju.png" alt="team_person2">
+                </div>
+                <div class="right">
+                    <h3>Sarah Jhonson</h3>
+                    <span class="role">Product Manager</span>
+                    <p>Aut maiores voluptates amet et quis praesentium qui senda para</p>
+                    <div class="icon">
+                        <a href="#"><img src="./images/twitter-x.hyoju.svg" alt="x"></a>
+                        <a href="#"><img src="./images/facebook.hyoju.svg" alt="facebook"></a>
+                        <a href="#"><img src="./images/instagram.hyoju.svg" alt="instagram"></a>
+                        <a href="#"><img src="./images/linkedin.hyoju.svg" alt="linkedin"></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="team_card">
+                <div class="left">
+                    <img src="./images/team.person3.hyoju.png" alt="team_person3">
+                </div>
+                <div class="right">
+                    <h3>William Anderson</h3>
+                    <span class="role">CTO</span>
+                    <p>Quisquam facilis cum velit laborum corrupti fuga rerum quia</p>
+                    <div class="icon">
+                        <a href="#"><img src="./images/twitter-x.hyoju.svg" alt="x"></a>
+                        <a href="#"><img src="./images/facebook.hyoju.svg" alt="facebook"></a>
+                        <a href="#"><img src="./images/instagram.hyoju.svg" alt="instagram"></a>
+                        <a href="#"><img src="./images/linkedin.hyoju.svg" alt="linkedin"></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="team_card">
+                <div class="left">
+                    <img src="./images/team.person4.hyoju.png" alt="team_person4">
+                </div>
+                <div class="right">
+                    <h3>Amanda Jepson</h3>
+                    <span class="role">Accountant</span>
+                    <p>Dolorum tempora officiis odit laborum officiis et et accusamus</p>
+                    <div class="icon">
+                        <a href="#"><img src="./images/twitter-x.hyoju.svg" alt="x"></a>
+                        <a href="#"><img src="./images/facebook.hyoju.svg" alt="facebook"></a>
+                        <a href="#"><img src="./images/instagram.hyoju.svg" alt="instagram"></a>
+                        <a href="#"><img src="./images/linkedin.hyoju.svg" alt="linkedin"></a>
+                    </div>
+                </div>
+
+            </div>
+
+            
+        </div>
+
+    </div>
+    </section>
+
+
+    <section id="pricing" class="pricing section">
+    <div class="inner">
+        <div class="section_title"> 
+            <h2>pricing</h2>
+            <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+        </div>
+
+        <div class="pricing_cards">
+            <div class="pricing_card"> <!-- 카드1-->
+                <h3>Free Plan</h3>
+                <div class="price">
+                    <span><sup>$</sup>0</span>
+                    <span>/ month</span>
+                </div>
+
+                <ul>
+                    
+                    <li><span>✓ </span>Quam adipiscing vitae proin</li>
+                    <li><span>✓ </span>Nec feugiat nisl pretium</li>
+                    <li><span>✓ </span>Nulla at volutpat diam uteera</li>
+                    <li class="x"><span >× </span><span class="cancel">Pharetra massa massa ultricies</span></li>
+                    <li class="x"><span >× </span><span class="cancel">Massa ultricies mi quis hendrerit</span></li>
+                </ul>
+                
+                <button>Buy Now</button>
+
+            </div><!-- 여기까지 카드1-->
+
+            <div class="pricing_card middle"> <!-- 카드2-->
+                <h3>Business Plan</h3> 
+                <div class="price">
+                    <span><sup>$</sup>29</span>
+                    <span>/ month</span>
+                </div>
+                
+                <ul>
+                    <li><span>✓ </span>Quam adipiscing vitae proin</li>
+                    <li><span>✓ </span>Nec feugiat nisl pretium</li>
+                    <li><span>✓ </span>Nulla at volutpat diam uteera</li>
+                    <li><span>✓ </span>Pharetra massa massa ultricies</li>
+                    <li><span>✓ </span>Massa ultricies mi quis hendrerit</li>
+                </ul>
+
+                <button>Buy Now</button>
+                
+
+            </div><!-- 여기까지 카드2-->
+
+            <div class="pricing_card"> <!-- 카드3-->
+                <h3>Developer Plan</h3> 
+                <div class="price">
+                    <span><sup>$</sup>49</span>
+                    <span>/ month</span>
+                </div>
+                
+                <ul>
+                    <li><span>✓ </span>Quam adipiscing vitae proin</li>
+                    <li><span>✓ </span>Nec feugiat nisl pretium</li>
+                    <li><span>✓ </span>Nulla at volutpat diam uteera</li>
+                    <li><span>✓ </span>Pharetra massa massa ultricies</li>
+                    <li><span>✓ </span>Massa ultricies mi quis hendrerit</li>
+                </ul>
+
+                <button>Buy Now</button>
+                
+
+            </div><!-- 여기까지 카드3-->
+
+        </div> <!-- 여기까지 카드 묶음-->
+        
+    </div>
+    </section>
+
+    <!--Testimonials 영역-->
+    <section class="testimonials section"> 
+    <div class="inner">
+        <div class="section_title">
+            <h2>Testimonials</h2>
+            <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+        </div>
+
+        <div class="slider">
+            <div class="slide_track">
+                <div class="slide">
+                    <img src="./images/testimonials.person1.hyoju.png" alt="person1">
+                    <h3>Saul Goodman</h3>
+                    <span>Ceo & Founder</span>
+                    <div class="stars">★★★★★</div>
+                    <p>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</p>
+                </div>
+
+                <div class="slide">
+                    <img src="./images/testimonials.person2.hyoju.png" alt="person2">
+                    <h3>Sara Wilsson</h3>
+                    <span>Designer</span>
+                    <div class="stars">★★★★★</div>
+                    <p>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</p>    
+                </div>
+
+                <div class="slide">
+                    <img src="./images/testimonials.person3.hyoju.png" alt="person3">
+                    <h3>Jena Karlis</h3>
+                    <span>Store Owner</span>
+                    <div class="stars">★★★★★</div>
+                    <p>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</p>    
+                </div>
+
+                <div class="slide">
+                    <img src="./images/testimonials.person4.hyoju.png" alt="person4">
+                    <h3>Matt Brandon</h3>
+                    <span>Freelancer</span>
+                    <div class="stars">★★★★★</div>
+                    <p>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</p>
+                </div>
+
+                
+                <div class="slide">
+                    <img src="./images/testimonials.person5.hyoju.png" alt="person5">
+                    <h3>John Larson</h3>
+                    <span>Entrepreneur</span>
+                    <div class="stars">★★★★★</div>
+                    <p>Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.</p>
+                </div>
+
+             </div>
+        </div>
+
+        <div class="dot">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- 카드 영역 -->
+    </div>
+    </section>
+
+
+    <section class="asked section">
+    <div class="inner">
+        <div class="section_title">
+            <h2>Frequently Asked Questions</h2>
+            <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+        </div>
+
+        <div class="asks">
+            <details>
+            <summary><img src="./images/question-circle.hyoju.svg" alt="quesmark">Non consectetur a erat nam at lectus urna duis? <span class="arrow"></span> </summary>
+            <p>Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.</p>
+            </details>
+
+            <details>
+            <summary><img src="./images/question-circle.hyoju.svg" alt="quesmark">Feugiat scelerisque varius morbi enim nunc faucibus a pellentesque? <span class="arrow"></span> </summary>
+            <p>Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa tincidunt dui.</p>
+            </details>
+
+            <details>
+            <summary><img src="./images/question-circle.hyoju.svg" alt="quesmark">Dolor sit amet consectetur adipiscing elit pellentesque? <span class="arrow"></span> </summary>
+            <p>Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit. Rutrum tellus pellentesque eu tincidunt. Lectus urna duis convallis convallis tellus. Urna molestie at elementum eu facilisis sed odio morbi quis</p>
+            </details>
+
+            <details>
+            <summary><img src="./images/question-circle.hyoju.svg" alt="quesmark">Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla? <span class="arrow"></span> </summary>
+            <p>Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa tincidunt dui.</p>
+            </details>
+
+            <details>
+            <summary><img src="./images/question-circle.hyoju.svg" alt="quesmark">Tempus quam pellentesque nec nam aliquam sem et tortor consequat? <span class="arrow"></span> </summary>
+            <p>Molestie a iaculis at erat pellentesque adipiscing commodo. Dignissim suspendisse in est ante in. Nunc vel risus commodo viverra maecenas accumsan. Sit amet nisl suscipit adipiscing bibendum est. Purus gravida quis blandit turpis cursus in</p>
+            </details>
+
+        </div>
+
+        
+    </div>
+    </section>
+        
+       
+
+
+
+
+    
+    <!-- 파트3 끝-->
+
+
+
+    <!-- Part4 담당 시작 -->
+
+    <!-- Subscribe to our newsletter 시작 -->
+
+    <section class="newsletter_ui">
+        <div class="left">
+            <div class="top">
+                <h2>Subscribe to our newsletter</h2>
+                <p>
+                    Proin eget tortor risus. Mauris blandit aliquet elit,
+                    eget tincidunt nibh<br>pulvinar a.
+                    Curabitur aliquet quam id dui posuere blandit.
+                </p>
+            </div>
+
+            <form class="bottom">
+                <input type="email" id="email_address" name="email_address"
+                placeholder="Email address...">
+                <button type="button" id="subscribe_btn">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="right">
+            <img src="images/newsletter.webp" alt="뉴스레터 사진">
+        </div>
+    </section>     
+
+    <!-- Subscribe to our newsletter 끝 -->
+
+
+    <!-- Recent Blog Posts 시작 -->
+    <section id="blog" class = "recent_blog_posts">
+        <div class = "section_title">
+            <h2>Recent Blog Posts</h2>
+            <p>Necessitatibus eius consequatur ex aliquid fuga eum 
+                quidem sint consectetur velit</p>
+        </div>
+
+        <div class = "section_bottom">
+            <div class = "blog_post">
+                <div class = "image">
+                        <a href="#"><img src="images/blog_post1.webp" alt="블로그 사진"></a>
+                        <span class = "date">DECEMBER 12</span>
+                </div>
+
+                <div class = "content">
+                    <h3><a href="#">Eum ad dolor et. Autem aut fugiat debitis</a></h3>
+                    <div class = "icons">
+                        <span class="person_icon"><img src="images/person.svg" alt="사람 아이콘"></span>
+                        <span>Julia Parker</span>
+                        <span>/</span>
+                        <span class="file_icon"><img src="images/folder.svg" alt="폴더 아이콘"></span>
+                        <span>Politics</span>
+                    </div>
+                    <a href="#" class = "read_more">Read More →</a>
+                </div>
+            </div>
+
+            <div class = "blog_post">
+                <div class = "image">
+                    <a href="#"><img src="images/blog_post2.webp" alt="블로그 사진"></a>
+                    <span class = "date">JULY 17</span>
+                </div>
+
+                <div class = "content">
+                    <h3><a href="#">Et repellendus molestiae qui est sed omnis</a></h3>
+                    <div class = "icons">
+                        <span class="person_icon"><img src="images/person.svg" alt="사람 아이콘"></span>
+                        <span>Mario Douglas</span>
+                        <span>/</span>
+                        <span class="file_icon"><img src="images/folder.svg" alt="폴더 아이콘"></span>
+                        <span>Sports</span>
+                    </div>
+                    <a href="#" class = "read_more">Read More →</a>
+                </div>
+            </div>
+
+            <div class = "blog_post">
+                <div class = "image">
+                    <a href="#"><img src="images/blog_post3.webp" alt="블로그 사진"></a>
+                    <span class = "date">SEPTEMBER 05</span>
+                </div>
+
+                <div class = "content">
+                    <h3><a href="#">Quia assumenda est et veritati tirana ploder</a></h3>
+                    <div class = "icons">
+                        <span class="person_icon"><img src="images/person.svg" alt="사람 아이콘"></span>
+                        <span>Lisa Hunter</span>
+                        <span>/</span>
+                        <span class="file_icon"><img src="images/folder.svg" alt="폴더 아이콘"></span>
+                        <span>Economics</span>
+                    </div>
+                    <a href="#" class = "read_more">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Recent Blog Posts 끝 -->
+
+
+    <!-- Contact 시작 -->
+    <section id="contact" class = "contact">
+        <div class = "section_title">
+            <h2>Contact</h2>
+            <p>Necessitatibus eius consequatur ex aliquid fuga eum 
+                quidem sint consectetur velit</p>
+        </div>
+
+        <div class = "section_content">
+            <div class = "left">
+                <div class = "contact_info">
+                    <div class = "content">
+                        <img src="images/address_icon.svg" class="icon" alt="주소 아이콘">
+                        <div class = "info">
+                            <h3>Address</h3>
+                            <p>A108 Adam Street, New York, NY 535022</p>
+                        </div>
+                    </div>
+
+                    <div class = "content">
+                        <img src="images/call_us_icon.svg" class="icon" alt="전화 아이콘">
+                        <div class = "info">
+                            <h3>Call Us</h3>
+                            <p>+1 5589 55488 55</p>
+                        </div>
+                    </div>
+
+                    <div class = "content">
+                        <img src="images/email_us_icon.svg" class="icon" alt="이메일 아이콘">
+                        <div class = "info">
+                            <h3>Email Us</h3>
+                            <p>info@example.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class = "map">
+                    <iframe src="https://maps.google.com/maps?q=Downtown+Conference+Center,
+                    157+William+St,NYC&amp;z=12&amp;output=embed&amp;hl=en"title="지도"></iframe>
+                </div>
+            </div>
+
+            <div class = "right">
+                <form action="#">
+                    <fieldset>
+                        <legend>메세지 보내기</legend>
+                        <div class = "user_info">
+                            <div class = "name">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name">
+                            </div>
+                            <div class = "email">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email">
+                            </div>
+                        </div>
+                        <div class = "message_info">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message"></textarea>
+                        </div>
+                        <button type = "submit" id="send_btn">Send Message</button>
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Contact 끝 -->
+
+
+    <!-- Join Our Newsletter 및 footer 시작 -->
+    <section class = "join_newsletter">
+        <div class="title">
+            <h2>Join Our Newsletter</h2>
+            <p>
+                Subscribe to our newsletter and receive the latest news 
+                about our products and services!
+            </p>
+        </div>
+
+        <form class="bottom">
+            <input type="email" id="join_email" name="join_email">
+            <button type="button" id="subscribe_btn">Subscribe</button>
+        </form>
+    </section>
+
+    
+    <footer class = "footer">
+        <div class = "footer_content">
+            <div class = "left">
+                <h2>ARSHA</h2>
+                <p class="address">A108 Adam Street<br>New York, NY 535022</p>
+                <p><strong>Phone:</strong> +1 5589 55488 55</p>
+                <p><strong>Email:</strong> info@example.com</p>
+            </div>
+
+            <div class = "right">
+                <div class = "link_and_services">
+                    <h3>Useful Links</h3>
+                    <div class = "link">
+                        <span class = "direction">›</span>
+                        <span><a href="#">Home</a></span>
+                    </div>
+                    <div class = "link">
+                        <span class = "direction">›</span>
+                        <span><a href="#">About us</a></span>
+                    </div>
+                    <div class = "link">
+                        <span class = "direction">›</span>
+                        <span><a href="#">Services</a></span>
+                    </div>
+                    <div class = "link">
+                        <span class = "direction">›</span>
+                        <span><a href="#">Terms of service</a></span>
+                    </div>
+                </div>
+
+                <div class = "link_and_services">
+                    <h3>Our Services</h3>
+                    <div class = "link">
+                        <span class = "direction">›</span>
+                        <span><a href="#">Web Design</a></span>
+                    </div>
+                    <div class = "link">
+                        <span class = "direction">›</span>
+                        <span><a href="#">Web Development</a></span>
+                    </div>
+                    <div class = "link">
+                        <span class = "direction">›</span>
+                        <span><a href="#">Product Management</a></span>
+                    </div>
+                    <div class = "link">
+                        <span class = "direction">›</span>
+                        <span><a href="#">Marketing</a></span>
+                    </div>
+                </div>
+
+                <div class = "follow">
+                    <h3>Follow Us</h3>
+                    <p>
+                        Cras fermentum odio eu feugiat lide par naso tierra
+                        videa magna derita valies
+                    </p>
+                    <div class = "icons">
+                        <a href="#"><img src="images/twitter-x.svg" alt="X 아이콘"></a>
+                        <a href="#"><img src="images/facebook.svg" alt="페이스북 아이콘"></a>
+                        <a href="#"><img src="images/instagram.svg" alt="인스타그램 아이콘"></a>
+                        <a href="#"><img src="images/linkedin.svg" alt="링크드인 아이콘"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class = "copyright">
+            <p>© Copyright <strong>ARSHA</strong> All Rights Reserved</p>
+            <p>Designed by <a href="#">BootstrapMade</a></p>
+        </div>
     </footer>
-
-    // ~~ 여기까지 Part4 담당
-
+    <!-- Join Our Newsletter 및 footer 끝 -->
+    <a href="#" class="scroll-top" aria-label="페이지 상단으로 이동">↑</a>
 </body>
 </html>
